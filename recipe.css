@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(245, 211, 216);
+font-family: 'Georgia', serif;
+display: flex;
+justify-content: center;
+}
+.recipe-card{
+    background-color:white;
+    height: 1540px;
+    width: 600px;  
+    margin-inline: 20%; 
+    margin-top: 20px;
+   padding-block: 30px;
+   border-radius: 12px;
+   padding-inline: 60px;
+  
+}    
+.food-img{
+    height: 250px;
+    width: 100%;
+    background-image: url('recipe.jpg');
+    background-size:cover ;
+    padding-block: 20px;
+    
+}
+.recipe-dis{
+    height: 100px;
+    width: 600px;
+    padding-top: 10px;
+    margin-bottom: 25px;
+}
+.recipe-dis h1{
+    margin-top: 15px;
+     margin-bottom: 10px;
+}
+
+h2{
+    font-size: 24px;
+    margin-top: 30px;
+    color: rgb(90, 62, 54);
+}
+
+.recipe-time{
+    margin: 20px 0 ;
+    padding: 15px;
+    border-radius: 10px;
+    background-color:  rgb(253, 241, 245);
+    
+}
+.recipe-time h3{
+    font-size: 20px;
+    color: rgb(140, 58, 93) ;
+     margin-bottom: 10px;
+}
+.recipe-time ul{
+    padding-left: 20px;
+    margin: 10px 0 0;
+}
+.recipe-time li{
+    margin-bottom: 6px;
+}
+li{
+    margin-bottom:8px;
+    line-height: 1.5;
+}
+.recipe-Ingredients h2{
+   margin-bottom: 10px;
+}
+.recipe-Ingredients ul{
+    margin-left: 20px;
+}
+.recipe-Ingredients{
+    padding-block: 20px;
+    border-bottom: 1px solid rgb(221, 221, 221);
+}
+.recipe-instructions h2{
+    margin-top: 40px;
+   margin-bottom: 10px;
+}
+.recipe-instructions ol{
+    margin-left: 20px;
+}
+.recipe-instructions{
+    padding-bottom:20px ;
+    border-bottom: 1px solid rgb(221, 221, 221);
+}
+.recipe-nutrition h2{
+    margin-bottom: 20px;
+}
+
+.recipe-nutrition table{
+    width: 100%;
+    border-collapse:collapse ;
+    margin-top: 15px;
+}
+.recipe-nutrition td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+.recipe-nutrition td:first-child {
+  color: #5a3e36;
+}
